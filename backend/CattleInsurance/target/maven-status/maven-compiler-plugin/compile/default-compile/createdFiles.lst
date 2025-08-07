@@ -1,0 +1,6 @@
+proj\cattleinsurance\CattleInsuranceApplication.class
+proj\cattleinsurance\controller\CattleController.class
+proj\cattleinsurance\controller\AuthController.class
+proj\cattleinsurance\controller\PolicyController.class
+proj\cattleinsurance\dto\LoginResponse.class
+proj\cattleinsurance\dto\LoginRequest.class

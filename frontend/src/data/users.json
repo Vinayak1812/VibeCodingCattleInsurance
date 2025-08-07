@@ -1,0 +1,237 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "john.farmer@email.com",
+      "password": "password123",
+      "userType": "farmer",
+      "profile": {
+        "firstName": "John",
+        "lastName": "Smith",
+        "farmName": "Smith Family Farm",
+        "location": "Texas, USA",
+        "phoneNumber": "+1-555-0123",
+        "farmSize": "250 acres",
+        "establishedYear": 2010,
+        "totalCattle": 125,
+        "profilePicture": "/api/placeholder/100/100"
+      },
+      "cattle": [
+        {
+          "id": "CTL001",
+          "tagNumber": "TX-001",
+          "name": "Bessie",
+          "breed": "Holstein",
+          "age": 3,
+          "weight": 1200,
+          "healthStatus": "Healthy",
+          "insuranceStatus": "Insured",
+          "policyNumber": "POL-2024-001",
+          "lastCheckup": "2024-01-15",
+          "vaccinations": ["Foot and Mouth", "Brucellosis", "IBR/BVD"],
+          "reproductiveStatus": "Pregnant",
+          "milkProduction": "High",
+          "value": 2500
+        },
+        {
+          "id": "CTL002",
+          "tagNumber": "TX-002",
+          "name": "Thunder",
+          "breed": "Angus",
+          "age": 5,
+          "weight": 1800,
+          "healthStatus": "Healthy",
+          "insuranceStatus": "Insured",
+          "policyNumber": "POL-2024-002",
+          "lastCheckup": "2024-01-10",
+          "vaccinations": ["Foot and Mouth", "Blackleg", "IBR/BVD"],
+          "reproductiveStatus": "Breeding Bull",
+          "milkProduction": "N/A",
+          "value": 4500
+        },
+        {
+          "id": "CTL003",
+          "tagNumber": "TX-003",
+          "name": "Daisy",
+          "breed": "Jersey",
+          "age": 2,
+          "weight": 900,
+          "healthStatus": "Under Treatment",
+          "insuranceStatus": "Pending",
+          "policyNumber": "POL-2024-003",
+          "lastCheckup": "2024-01-20",
+          "vaccinations": ["Foot and Mouth", "Brucellosis"],
+          "reproductiveStatus": "Open",
+          "milkProduction": "Medium",
+          "value": 1800
+        }
+      ],
+      "insurancePolicies": [
+        {
+          "policyNumber": "POL-2024-001",
+          "cattleId": "CTL001",
+          "policyType": "Comprehensive Coverage",
+          "startDate": "2024-01-01",
+          "endDate": "2024-12-31",
+          "premium": 250,
+          "coverage": 2500,
+          "status": "Active",
+          "benefits": ["Death", "Theft", "Disease", "Accident", "Natural Disaster"]
+        },
+        {
+          "policyNumber": "POL-2024-002",
+          "cattleId": "CTL002",
+          "policyType": "Premium Coverage",
+          "startDate": "2024-01-01",
+          "endDate": "2024-12-31",
+          "premium": 450,
+          "coverage": 4500,
+          "status": "Active",
+          "benefits": ["Death", "Theft", "Disease", "Accident", "Natural Disaster", "Loss of Use"]
+        },
+        {
+          "policyNumber": "POL-2024-003",
+          "cattleId": "CTL003",
+          "policyType": "Basic Coverage",
+          "startDate": "2024-02-01",
+          "endDate": "2025-01-31",
+          "premium": 180,
+          "coverage": 1800,
+          "status": "Pending",
+          "benefits": ["Death", "Theft", "Major Disease"]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "CLM-2024-001",
+          "policyNumber": "POL-2023-015",
+          "cattleId": "CTL-OLD-001",
+          "claimType": "Death - Disease",
+          "dateReported": "2024-01-05",
+          "claimAmount": 2200,
+          "status": "Approved",
+          "description": "Cattle died due to sudden illness despite immediate veterinary care",
+          "settlementAmount": 2200,
+          "settlementDate": "2024-01-25"
+        }
+      ],
+      "notifications": [
+        {
+          "id": 1,
+          "type": "reminder",
+          "title": "Vaccination Due",
+          "message": "Daisy (TX-003) is due for IBR/BVD vaccination",
+          "date": "2024-01-25",
+          "priority": "medium",
+          "read": false
+        },
+        {
+          "id": 2,
+          "type": "policy",
+          "title": "Policy Renewal",
+          "message": "Your insurance policies will expire in 60 days. Renew now to avoid coverage gaps.",
+          "date": "2024-01-20",
+          "priority": "high",
+          "read": false
+        },
+        {
+          "id": 3,
+          "type": "claim",
+          "title": "Claim Approved",
+          "message": "Your claim CLM-2024-001 has been approved and payment is being processed.",
+          "date": "2024-01-25",
+          "priority": "high",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "email": "jr.admin@cattleguard.com",
+      "password": "jr123456",
+      "userType": "jrAdmin",
+      "profile": {
+        "firstName": "Alex",
+        "lastName": "Smith",
+        "role": "Junior Administrator",
+        "department": "Claims Processing",
+        "phoneNumber": "+1-555-0101",
+        "email": "jr.admin@cattleguard.com"
+      }
+    },
+    {
+      "id": 3,
+      "email": "sr.admin@cattleguard.com",
+      "password": "sr123456",
+      "userType": "srAdmin",
+      "profile": {
+        "firstName": "Maria",
+        "lastName": "Garcia",
+        "role": "Senior Administrator",
+        "department": "System Administration",
+        "phoneNumber": "+1-555-0102",
+        "email": "sr.admin@cattleguard.com"
+      }
+    },
+    {
+      "id": 4,
+      "email": "mary.rancher@email.com",
+      "password": "ranch456",
+      "userType": "farmer",
+      "profile": {
+        "firstName": "Mary",
+        "lastName": "Johnson",
+        "farmName": "Johnson Ranch",
+        "location": "Montana, USA",
+        "phoneNumber": "+1-555-0456",
+        "farmSize": "500 acres",
+        "establishedYear": 2005,
+        "totalCattle": 200,
+        "profilePicture": "/api/placeholder/100/100"
+      },
+      "cattle": [
+        {
+          "id": "CTL004",
+          "tagNumber": "MT-001",
+          "name": "Champion",
+          "breed": "Hereford",
+          "age": 4,
+          "weight": 1600,
+          "healthStatus": "Healthy",
+          "insuranceStatus": "Insured",
+          "policyNumber": "POL-2024-004",
+          "lastCheckup": "2024-01-12",
+          "vaccinations": ["Foot and Mouth", "Blackleg", "IBR/BVD", "Brucellosis"],
+          "reproductiveStatus": "Breeding Bull",
+          "milkProduction": "N/A",
+          "value": 3800
+        }
+      ],
+      "insurancePolicies": [
+        {
+          "policyNumber": "POL-2024-004",
+          "cattleId": "CTL004",
+          "policyType": "Premium Coverage",
+          "startDate": "2024-01-01",
+          "endDate": "2024-12-31",
+          "premium": 380,
+          "coverage": 3800,
+          "status": "Active",
+          "benefits": ["Death", "Theft", "Disease", "Accident", "Natural Disaster", "Loss of Use"]
+        }
+      ],
+      "claims": [],
+      "notifications": [
+        {
+          "id": 1,
+          "type": "general",
+          "title": "Welcome to CattleGuard",
+          "message": "Your account has been successfully set up. Start managing your cattle insurance today!",
+          "date": "2024-01-15",
+          "priority": "low",
+          "read": false
+        }
+      ]
+    }
+  ]
+} 
